@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXORA — Digital Experiences</title>
+  <meta name="description" content="NEXORA builds modern, premium websites for ambitious businesses.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #080808;
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 8%;
+      border-bottom: 1px solid #222;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: 3px;
+    }
+
+    nav a {
+      color: #aaa;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .hero {
+      min-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 80px 10%;
+    }
+
+    .tag {
+      color: #999;
+      letter-spacing: 4px;
+      font-size: 12px;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      font-size: clamp(48px, 10vw, 100px);
+      line-height: 1.05;
+      letter-spacing: -5px;
+      max-width: 850px;
+    }
+
+    h1 span {
+      color: #777;
+    }
+
+    .hero p {
+      color: #999;
+      max-width: 450px;
+      line-height: 1.8;
+      margin: 30px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      background: white;
+      color: black;
+      padding: 16px 25px;
+      text-decoration: none;
+      font-weight: bold;
+      width: fit-content;
+      transition: .3s;
+    }
+
+    .btn:hover {
+      background: #bbb;
+    }
+
+    section {
+      padding: 90px 10%;
+      border-top: 1px solid #222;
+    }
+
+    .section-label {
+      color: #777;
+      font-size: 12px;
+      letter-spacing: 3px;
+      margin-bottom: 25px;
+    }
+
+    h2 {
+      font-size: clamp(32px, 6vw, 55px);
+      margin-bottom: 25px;
+    }
+
+    .description {
+      color: #999;
+      line-height: 1.9;
+      max-width: 550px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 45px;
+    }
+
+    .service {
+      border: 1px solid #292929;
+      padding: 30px;
+      min-height: 150px;
+    }
+
+    .service h3 {
+      margin-bottom: 15px;
+    }
+
+    .service p {
+      color: #888;
+      line-height: 1.7;
+      font-size: 14px;
+    }
+
+    footer {
+      padding: 35px 10%;
+      color: #777;
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    @media(max-width: 600px) {
+      nav { padding: 22px 6%; }
+      .hero { padding: 60px 7%; }
+      section { padding: 70px 7%; }
+      h1 { letter-spacing: -3px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">NEXORA.</div>
+    <a href="#contact">LET'S TALK ↗</a>
+  </nav>
+
+  <main>
+    <div class="hero">
+      <div class="tag">INDEPENDENT DIGITAL AGENCY</div>
+
+      <h1>
+        We build<br>
+        <span>digital experiences.</span>
+      </h1>
+
+      <p>
+        We create modern, high-performance websites
+        that help ambitious businesses stand out,
+        build trust and grow online.
+      </p>
+
+      <a href="#contact" class="btn">Start a project ↗</a>
+    </div>
+
+    <section>
+      <div class="section-label">01 / ABOUT US</div>
+      <h2>Built to make<br>an impression.</h2>
+      <p class="description">
+        NEXORA is a digital agency focused on creating
+        clean, modern and powerful websites.
+        We believe every business deserves a strong
+        digital presence.
+      </p>
+    </section>
+
+    <section>
+      <div class="section-label">02 / WHAT WE DO</div>
+      <h2>Our services.</h2>
+
+      <div class="services">
+        <div class="service">
+          <h3>Web Design</h3>
+          <p>Clean, premium designs that capture attention.</p>
+        </div>
+
+        <div class="service">
+          <h3>Web Development</h3>
+          <p>Responsive websites built for every screen.</p>
+        </div>
+
+        <div class="service">
+          <h3>Website Redesign</h3>
+          <p>Transforming outdated websites into modern experiences.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-label">03 / CONTACT</div>
+      <h2>Have a project<br>in mind?</h2>
+      <p class="description">
+        Let's build something meaningful together.
+      </p>
+      <br><br>
+      <a class="btn" href="https://wa.me/91YOURNUMBER">
+        Let's talk ↗
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <div>NEXORA. © 2026</div>
+    <div>DESIGNED WITH PURPOSE.</div>
+  </footer>
+
+</body>
+</html>
